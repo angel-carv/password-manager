@@ -3,6 +3,8 @@ import string
 import tkinter as tk
 from tkinter import ttk
 from tkinter import messagebox
+import qrcode
+import time
 
 pLength = 15
 lowercase = string.ascii_lowercase
